@@ -7,12 +7,15 @@ void setup() {
 
 //🟢Draw Procedure - Runs on Repeat
 void draw(){
-  fill(255,255,255,0);
+  fill(500,255,255,0);
   strokeWeight(3);
   
   //💡⬇️⬇️⬇️💡 Your Code For This Unit Goes Here
-  ellipse(50,50,100,80);
-  
+  ellipse(200,50,100,80);
+  ellipse(215,48,15,15);
+  ellipse(170,48,15,15);
+  ellipse(200,135,110,90);
+  ellipse(200,250,155,140);
 
 }
 
@@ -28,7 +31,6 @@ void mousePressed(){
   fill(fillR,fillG,fillB);
   strokeWeight(1);
   ellipse(mouseX, mouseY, 12, 12);
-  var myText = "x: " + mouseX + "\ny: " + mouseY;
   text(myText, mouseX + 15, mouseY);
   console.log(myText);
 }
@@ -43,6 +45,12 @@ void keyPressed(){
     fillR = random(100,255);
     fillG = 0;
     fillB = 0;
+  }
+
+    if(key == 'b' || key == 'R'){
+    fillR = 0;
+    fillG = 0;
+    fillB = random(100,255);
   }
 
   if(key == 'g' || key == 'G'){
